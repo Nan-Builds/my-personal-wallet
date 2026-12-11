@@ -1,7 +1,7 @@
 // Service worker: makes the app load with no internet.
 // Strategy: answer from the cache first, refresh the cache in the background.
 // Bump CACHE_NAME when you want every phone to drop its old cached files.
-const CACHE_NAME = 'nan-dungeon-v4';
+const CACHE_NAME = 'coinbound-v2';
 const SHELL = ['./', './index.html', './app.js', './app.css', './manifest.webmanifest', './icon.svg', './icon-192.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {

@@ -1,7 +1,7 @@
 {
-  "name": "NAN: DUNGEON",
-  "short_name": "NAN DUNGEON",
-  "description": "Manage your money like an RPG.",
+  "name": "Coinbound",
+  "short_name": "Coinbound",
+  "description": "Your coins, your road.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
